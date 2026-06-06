@@ -1,0 +1,650 @@
+<section class="part" id="part-07" data-part="7" data-roman="VII" data-title-en="Semiconductors &amp; the Energy of Computation" data-title-cn="半导体与计算的能量">
+
+  <div class="part-head reveal">
+    <div class="part-kicker">
+      <span class="en">PART VII · Semiconductors &amp; Computation</span>
+      <span class="cn">第七部分 · 半导体与计算</span>
+    </div>
+    <h2 class="part-title">
+      <span class="en">Semiconductors &amp; the Energy of Computation</span>
+      <span class="cn">半导体与计算的能量</span>
+    </h2>
+    <p class="part-lead">
+      <span class="en">The paradox of the digital age: computation feels weightless, instant, free — yet the factories that produce the chips it runs on consume energy at the scale of cities. A single EUV lithography machine draws over a megawatt. A leading-edge fab never sleeps, never dims. The silicon inside your pocket is the most energy-intensive object ever mass-produced.</span>
+      <span class="cn">数字时代的悖论：计算感觉无形、即时、近乎免费——然而生产芯片的工厂所消耗的能量，足以比肩一座中型城市。单台EUV光刻机的功耗超过一兆瓦。一座先进芯片厂从不停歇，从不减速。你口袋里的那枚硅片，是人类有史以来批量生产的能量密度最高的物体。</span>
+    </p>
+  </div>
+
+  <div class="part-body reveal">
+    <span class="en">Modern semiconductor manufacturing is perhaps the most complex industrial process ever devised. A leading-edge logic chip — a 3 nm or 2 nm node processor — passes through more than 1,000 individual processing steps before it leaves the fab. Each step demands extreme precision: temperatures controlled to fractions of a degree, pressures measured in millitorr, contamination levels measured in parts per trillion. Maintaining these conditions 24 hours a day, 365 days a year, consumes enormous amounts of energy before a single transistor is switched on.</span>
+    <span class="cn">现代半导体制造，或许是人类迄今设计的最复杂的工业流程。一枚先进逻辑芯片——3纳米或2纳米节点的处理器——在出厂之前需要经历超过一千道独立加工步骤。每一步都要求极致的精度：温度控制在零点几摄氏度以内，压力精确到毫托量级，污染浓度以万亿分之一计量。全年无休、每天二十四小时维持这些条件，在第一个晶体管导通之前，就已耗尽大量能量。</span>
+  </div>
+
+  <div class="part-body reveal">
+    <span class="en">The energy architecture of a fab is counterintuitive. The machines that etch circuits — plasma etchers, chemical vapor deposition reactors, ion implanters — consume significant power, but the clean-room infrastructure that surrounds them often dwarfs the process tools themselves. Heating, ventilation, and air conditioning (HVAC) systems must maintain ISO Class 1 air cleanliness across tens of thousands of square meters, filtering out particles smaller than 100 nm while keeping humidity stable to within fractions of a percent. Ultrapure water (UPW) systems purify water to less than one part per trillion of contamination — a process requiring multi-stage reverse osmosis, UV oxidation, and ion exchange, drawing hundreds of kilowatts continuously. Gas abatement systems neutralize the toxic and pyrophoric process gases that photolithography and etching produce. Together, these support systems can account for 60–70% of a fab's total electricity consumption.</span>
+    <span class="cn">晶圆厂的能量架构出人意料。蚀刻电路的设备——等离子蚀刻机、化学气相沉积反应器、离子注入机——确实耗电不少，但围绕它们的洁净室基础设施往往远超工艺设备本身。暖通空调系统必须在数万平方米范围内维持ISO 1级洁净度，过滤掉小于100纳米的颗粒，同时将湿度精确控制在百分之零点几以内。超纯水系统将水纯化至每万亿分之一以下的污染浓度——这一过程需要多级反渗透、紫外线氧化和离子交换，持续消耗数百千瓦。废气处理系统则中和光刻和蚀刻产生的有毒及自燃工艺气体。这些支撑系统合计可占晶圆厂总电力消耗的60%至70%。</span>
+  </div>
+
+  <div class="part-body reveal">
+    <span class="en">EUV — extreme ultraviolet — lithography is the crown jewel of the semiconductor industry, and its energy appetite matches its ambition. ASML's NXE and EXE series machines generate 13.5 nm light by firing high-power CO₂ lasers at tiny tin droplets 50,000 times per second, converting them into plasma that radiates EUV photons. The laser sources alone draw around 400–500 kW; the full scanner system — including vacuum chambers, mirror cooling, reticle stages, wafer handlers, and control electronics — exceeds 1 MW per machine. A large fab may run 15 to 30 EUV scanners simultaneously. The energy cost of patterning a single wafer layer with EUV: several kilowatt-hours, before accounting for any other fab process.</span>
+    <span class="cn">EUV——极紫外光刻——是半导体行业的皇冠明珠，其能量胃口与其雄心相称。ASML的NXE和EXE系列光刻机通过每秒向微小锡液滴发射高功率CO₂激光5万次，将其转化为辐射EUV光子的等离子体，产生13.5纳米波长的光。仅激光光源就消耗约400至500千瓦；整套扫描仪系统——包括真空腔体、反射镜冷却、光罩台、硅片传送和控制电子——每台超过1兆瓦。大型晶圆厂可能同时运行15至30台EUV光刻机。用EUV曝光单层晶圆的能量成本：仅此工序就需数千瓦时，还不计其他制程。</span>
+  </div>
+
+  <!-- STAT GRID -->
+  <div class="grid grid-4 reveal">
+    <div class="stat">
+      <div class="sv">1,000<span style="font-size:0.48em;color:var(--ink-dim)">+ MW</span></div>
+      <div class="sl"><span class="en">Leading-edge fab</span><span class="cn">先进晶圆厂</span></div>
+      <div class="sd"><span class="en">Peak electrical load of a single N3/N2 fab — comparable to a mid-sized city</span><span class="cn">单座N3/N2节点晶圆厂的峰值电力负荷，相当于一座中等城市</span></div>
+    </div>
+    <div class="stat">
+      <div class="sv">&gt;1 <span style="font-size:0.48em;color:var(--ink-dim)">MW</span></div>
+      <div class="sl"><span class="en">Per EUV scanner</span><span class="cn">每台EUV光刻机</span></div>
+      <div class="sd"><span class="en">ASML's EUV machines draw more than 1 MW each; a fab may run 15–30 simultaneously</span><span class="cn">ASML每台EUV光刻机功耗逾1兆瓦；单厂可同时运行15至30台</span></div>
+    </div>
+    <div class="stat">
+      <div class="sv">60–70<span style="font-size:0.48em;color:var(--ink-dim)">%</span></div>
+      <div class="sl"><span class="en">Infrastructure share</span><span class="cn">基础设施占比</span></div>
+      <div class="sd"><span class="en">HVAC, ultrapure water, gas abatement — not the process tools — dominate fab energy consumption</span><span class="cn">暖通空调、超纯水、废气处理——而非工艺设备本身——主导着晶圆厂的能耗结构</span></div>
+    </div>
+    <div class="stat">
+      <div class="sv">~100<span style="font-size:0.48em;color:var(--ink-dim)">kWh</span></div>
+      <div class="sl"><span class="en">Per wafer (advanced)</span><span class="cn">每片晶圆（先进节点）</span></div>
+      <div class="sd"><span class="en">Energy embedded in producing a single 300mm leading-edge logic wafer, cradle-to-gate</span><span class="cn">生产一片300毫米先进逻辑晶圆从原料到出厂所嵌入的能量</span></div>
+    </div>
+  </div>
+
+  <!-- CARD GRID -->
+  <div class="grid grid-3 reveal">
+    <div class="card">
+      <div class="ci"><span class="en">CLEAN ROOM · ISO CLASS 1</span><span class="cn">洁净室 · ISO 1级</span></div>
+      <div class="ct"><span class="en">The Invisible Energy Floor</span><span class="cn">隐形能量底座</span></div>
+      <div class="cb">
+        <span class="en">A Class 1 clean room allows fewer than 10 particles ≥ 0.1 µm per cubic foot of air. Maintaining this requires air changes at 600× per hour — HVAC fans run continuously at enormous power. The clean room itself, not the lithography tools, is often the largest single energy consumer in a fab.</span>
+        <span class="cn">1级洁净室要求每立方英尺空气中不超过10个≥0.1微米的颗粒。维持这一标准需要每小时换气600次——暖通空调风机持续全功率运转。洁净室本身，而非光刻设备，往往是晶圆厂最大的单项耗能来源。</span>
+      </div>
+      <div style="margin-top:14px">
+        <span class="tag">HVAC</span>
+        <span class="tag"><span class="en">Particle Control</span><span class="cn">颗粒控制</span></span>
+        <span class="tag"><span class="en">24/7 Operation</span><span class="cn">全天候运行</span></span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ci"><span class="en">EUV LITHOGRAPHY · 13.5 NM</span><span class="cn">EUV光刻 · 13.5纳米</span></div>
+      <div class="ct"><span class="en">Light Written in Plasma</span><span class="cn">等离子体书写的光</span></div>
+      <div class="cb">
+        <span class="en">EUV light cannot travel through air or glass — it must propagate in ultra-high vacuum and reflect off specialized Mo/Si multilayer mirrors with only 70% efficiency per reflection. The optical path requires 11 mirrors, meaning &lt;3% of generated photons reach the wafer. This inefficiency is fundamental and unavoidable; compensating demands ever more laser power input.</span>
+        <span class="cn">EUV光无法在空气或玻璃中传播——必须在超高真空中传输，并通过每次反射效率仅约70%的Mo/Si多层膜反射镜反射。光学路径需要11块反射镜，意味着不足3%的生成光子能到达晶圆。这一效率损耗在物理上不可避免；补偿这一损耗需要持续增大激光功率投入。</span>
+      </div>
+      <div style="margin-top:14px">
+        <span class="tag">ASML</span>
+        <span class="tag"><span class="en">Vacuum Optics</span><span class="cn">真空光学</span></span>
+        <span class="tag">&gt;1 MW</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ci"><span class="en">ULTRAPURE WATER · &lt;1 PPT</span><span class="cn">超纯水 · &lt;1万亿分之一</span></div>
+      <div class="ct"><span class="en">Water Purer Than Anything Natural</span><span class="cn">比任何天然水更纯净</span></div>
+      <div class="cb">
+        <span class="en">Fab-grade ultrapure water is so pure it is corrosive — it leaches ions from any container it touches. Producing it requires multi-stage reverse osmosis, UV oxidation, mixed-bed ion exchange, and continuous recirculation loops. A large fab consumes millions of gallons of UPW per day, and the purification process alone draws hundreds of kilowatts around the clock.</span>
+        <span class="cn">晶圆厂级超纯水纯净到具有腐蚀性——它会从接触的任何容器中溶出离子。生产超纯水需要多级反渗透、紫外线氧化、混床离子交换和持续循环回路。大型晶圆厂每天消耗数百万加仑超纯水，仅纯化过程就全天候消耗数百千瓦电力。</span>
+      </div>
+      <div style="margin-top:14px">
+        <span class="tag">RO</span>
+        <span class="tag"><span class="en">Ion Exchange</span><span class="cn">离子交换</span></span>
+        <span class="tag"><span class="en">Continuous Loop</span><span class="cn">连续循环</span></span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ci"><span class="en">GAS ABATEMENT · PFAS / PFCs</span><span class="cn">废气处理 · 全氟化合物</span></div>
+      <div class="ct"><span class="en">Neutralizing the Invisible Byproducts</span><span class="cn">中和无形副产品</span></div>
+      <div class="cb">
+        <span class="en">Plasma etching and CVD processes produce perfluorocarbons (PFCs), nitrogen trifluoride (NF₃), and silane (SiH₄) — gases that are either potent greenhouse gases (some with GWP &gt;10,000×), toxic, or pyrophoric. Abatement systems — thermal oxidizers, wet scrubbers, plasma abaters — destroy these gases before atmospheric release, consuming significant electricity to sustain the combustion or plasma temperatures required.</span>
+        <span class="cn">等离子体蚀刻和CVD工艺产生全氟碳化物、三氟化氮和硅烷——这些气体要么是强效温室气体（部分GWP超过10,000倍），要么具有毒性或自燃性。废气处理系统——热氧化炉、湿式洗涤塔、等离子体处理器——在排放到大气之前将这些气体分解，维持所需燃烧温度或等离子体温度需要消耗大量电力。</span>
+      </div>
+      <div style="margin-top:14px">
+        <span class="tag">PFCs</span>
+        <span class="tag">NF₃</span>
+        <span class="tag"><span class="en">Thermal Oxidizer</span><span class="cn">热氧化炉</span></span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ci"><span class="en">EMBODIED ENERGY · CHIP LIFECYCLE</span><span class="cn">隐含能量 · 芯片生命周期</span></div>
+      <div class="ct"><span class="en">The Energy Inside Every Chip</span><span class="cn">每枚芯片内的能量</span></div>
+      <div class="cb">
+        <span class="en">The energy embedded in producing a modern smartphone chip — from mining silicon and refining chemicals to running hundreds of fab process steps — is estimated at 0.3–2 kWh per chip, depending on node and complexity. For a fab producing 100,000 wafers/month at ~600 chips/wafer, manufacturing energy alone exceeds several hundred gigawatt-hours per year — before any chip is ever turned on.</span>
+        <span class="cn">生产一枚现代智能手机芯片所嵌入的能量——从开采硅矿和精制化学品到运行数百道制程步骤——估计每枚芯片0.3至2千瓦时，具体取决于节点和复杂度。对于月产10万片晶圆、每片约600颗芯片的晶圆厂，仅制造能耗每年就超过数百吉瓦时——而这发生在任何一枚芯片通电之前。</span>
+      </div>
+      <div style="margin-top:14px">
+        <span class="tag"><span class="en">Embodied Carbon</span><span class="cn">隐含碳</span></span>
+        <span class="tag"><span class="en">Lifecycle Analysis</span><span class="cn">生命周期分析</span></span>
+        <span class="tag"><span class="en">0.3–2 kWh/chip</span><span class="cn">每芯片0.3–2度电</span></span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ci"><span class="en">SCALING PARADOX · DENNARD vs REALITY</span><span class="cn">缩放悖论 · 登纳德定律与现实</span></div>
+      <div class="ct"><span class="en">The Promise That Quietly Broke</span><span class="cn">悄然失效的承诺</span></div>
+      <div class="cb">
+        <span class="en">Dennard scaling promised that as transistors shrank, power density would stay constant — smaller chips would run cooler and faster. This held until ~2005, when leakage current made further voltage scaling impossible. Today, advanced chips run hotter than ever; the industry has pivoted to chiplets, 3D stacking, and specialized accelerators. But each new generation of fab equipment draws more power than the last — the paradox deepens as nodes shrink.</span>
+        <span class="cn">登纳德缩放定律承诺：随着晶体管缩小，功率密度将保持不变——更小的芯片将运行得更凉、更快。这一规律在2005年前后失效，因为漏电流使进一步降低电压成为不可能。如今，先进芯片比以往任何时候都更热；行业转向小芯片、三维堆叠和专用加速器。但每一代新的制造设备都比上一代耗电更多——节点越小，悖论越深。</span>
+      </div>
+      <div style="margin-top:14px">
+        <span class="tag"><span class="en">Dennard Scaling</span><span class="cn">登纳德缩放</span></span>
+        <span class="tag">Chiplets</span>
+        <span class="tag">3D IC</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIZ -->
+  <div class="viz reveal">
+    <div class="viz-head">
+      <div class="viz-title">
+        <span class="en">Fab Energy Flow</span>
+        <span class="cn">晶圆厂能量流</span>
+      </div>
+      <div class="viz-hint">
+        <span class="en">Interactive Sankey · adjust throughput</span>
+        <span class="cn">交互式桑基图 · 调节产量</span>
+      </div>
+    </div>
+    <div class="viz-stage" style="height:420px">
+      <canvas id="p07-canvas" aria-label="Fab energy flow diagram"></canvas>
+    </div>
+    <div class="viz-controls">
+      <div class="field">
+        <label for="p07-slider">
+          <span class="en">Wafer Throughput</span>
+          <span class="cn">晶圆产量</span>
+        </label>
+        <input class="range" id="p07-slider" type="range" min="20" max="150" value="80" step="1" />
+      </div>
+      <span class="readout" id="p07-throughput-label">80,000 <span class="en">wafers/month</span><span class="cn">片/月</span></span>
+    </div>
+    <div class="viz-readout" id="p07-readout">—</div>
+  </div>
+
+  <blockquote class="quote reveal">
+    <span class="en">"The transistor is the most transformative invention of the twentieth century — and the factory that makes it may be the most energy-hungry building ever constructed."</span>
+    <span class="cn">「晶体管是二十世纪最具变革性的发明——而制造它的工厂，或许是人类有史以来建造的最耗能的建筑。」</span>
+    <span class="attr"><span class="en">Power Civilization Engine · Part VII</span><span class="cn">能量文明引擎 · 第七部分</span></span>
+  </blockquote>
+
+</section>
+
+<script>
+(function(){
+  var cv = document.getElementById('p07-canvas');
+  if (!cv) return;
+  var ctx = cv.getContext('2d');
+  if (!ctx) return;
+  var stage = cv.parentNode;
+  var W, H;
+
+  function resize() {
+    var r = stage.getBoundingClientRect();
+    cv.width = Math.floor(r.width);
+    cv.height = Math.floor(r.height);
+    W = cv.width;
+    H = cv.height;
+  }
+  resize();
+  window.addEventListener('resize', function(){ resize(); drawStatic(); });
+
+  var REDUCE = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ── DATA ──────────────────────────────────────────────────────────────────
+  // Each flow segment: id, label-en, label-cn, share (fraction of total),
+  // color [r,g,b], y-offset factor (for ribbon positioning)
+  var FLOWS = [
+    { id:'hvac',  en:'HVAC / Clean Room',    cn:'暖通空调 / 洁净室',    share:0.32, r:63,  g:224, b:255 },
+    { id:'euv',   en:'EUV Lithography',      cn:'EUV光刻',              share:0.22, r:255, g:194, b:75  },
+    { id:'etch',  en:'Etch & CVD',           cn:'蚀刻与化学气相沉积',   share:0.14, r:91,  g:140, b:255 },
+    { id:'upw',   en:'Ultrapure Water',      cn:'超纯水系统',            share:0.12, r:56,  g:242, b:176 },
+    { id:'abate', en:'Gas Abatement',        cn:'废气处理',              share:0.10, r:255, g:94,  b:168 },
+    { id:'other', en:'Metrology & Misc',     cn:'量测与其他',            share:0.10, r:169, g:139, b:255 }
+  ];
+
+  // base fab MW at 80k wafers/month reference
+  var BASE_MW = 800;  // ~800 MW total for a large leading-edge fab at full throughput
+  var BASE_THROUGHPUT = 80;  // thousands of wafers/month
+
+  // state
+  var throughput = 80; // kilo-wafers/month
+  var particles = [];
+  var animId = null;
+  var lastTime = 0;
+
+  function totalMW() {
+    return Math.round(BASE_MW * (throughput / BASE_THROUGHPUT));
+  }
+
+  function kwhPerWafer() {
+    var mw = totalMW();
+    // hours in a month: ~730
+    var mwh = mw * 730;
+    var kWh = mwh * 1000;
+    return Math.round(kWh / (throughput * 1000));
+  }
+
+  function kwhPerChip() {
+    // ~600 chips per 300mm wafer (rough advanced-node estimate)
+    return (kwhPerWafer() / 600).toFixed(1);
+  }
+
+  // ── LAYOUT ────────────────────────────────────────────────────────────────
+  function layout() {
+    var pad = 24;
+    var srcX = pad + 40;      // source block right edge
+    var dstX = W - pad - 40;  // destination left edge
+
+    // source block: single tall rect on left
+    var srcH = H * 0.72;
+    var srcY = (H - srcH) / 2;
+
+    // ribbon band height
+    var totalBandH = srcH * 0.88;
+    var startY = srcY + srcH * 0.06;
+
+    // compute each ribbon's height and y
+    var ribbons = [];
+    var yOff = startY;
+    for (var i = 0; i < FLOWS.length; i++) {
+      var f = FLOWS[i];
+      var rh = totalBandH * f.share;
+      // destination: spread out vertically with slight spacing
+      var dstH = rh * 0.85;
+      var dstY = startY + (totalBandH - totalBandH * 0.9) * i / (FLOWS.length - 1) + (totalBandH * 0.9 * (yOff - startY) / totalBandH);
+      ribbons.push({
+        f: f,
+        srcY: yOff + rh / 2,
+        srcH: rh,
+        dstY: 0,  // computed below
+        dstH: dstH,
+        rh: rh
+      });
+      yOff += rh;
+    }
+
+    // distribute destination Y positions evenly
+    var dstPad = 28;
+    var dstTotalH = H - dstPad * 2;
+    var dstSlotH = dstTotalH / FLOWS.length;
+    for (var j = 0; j < ribbons.length; j++) {
+      ribbons[j].dstY = dstPad + dstSlotH * j + dstSlotH / 2;
+    }
+
+    return {
+      srcX: srcX,
+      srcY: srcY,
+      srcH: srcH,
+      dstX: dstX,
+      ribbons: ribbons
+    };
+  }
+
+  // ── DRAW STATIC ───────────────────────────────────────────────────────────
+  function drawStatic() {
+    if (!ctx || !W || !H) return;
+    ctx.clearRect(0, 0, W, H);
+    var L = layout();
+    var lang = document.documentElement.getAttribute('data-lang') || 'en';
+
+    // ── background grid lines
+    ctx.save();
+    ctx.strokeStyle = 'rgba(90,150,230,0.07)';
+    ctx.lineWidth = 1;
+    for (var gx = 0; gx < W; gx += 60) {
+      ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H); ctx.stroke();
+    }
+    for (var gy = 0; gy < H; gy += 60) {
+      ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke();
+    }
+    ctx.restore();
+
+    // ── draw ribbons (Bezier fills)
+    for (var i = 0; i < L.ribbons.length; i++) {
+      var rib = L.ribbons[i];
+      var f = rib.f;
+      var alpha = 0.18;
+
+      var x0 = L.srcX;
+      var x1 = L.dstX;
+      var cpx = (x0 + x1) / 2;
+
+      var topSrcY = rib.srcY - rib.srcH / 2;
+      var botSrcY = rib.srcY + rib.srcH / 2;
+      var topDstY = rib.dstY - rib.rh * 0.38;
+      var botDstY = rib.dstY + rib.rh * 0.38;
+
+      // Gradient along ribbon
+      var grad = ctx.createLinearGradient(x0, 0, x1, 0);
+      grad.addColorStop(0,   'rgba(' + f.r + ',' + f.g + ',' + f.b + ',0.4)');
+      grad.addColorStop(0.5, 'rgba(' + f.r + ',' + f.g + ',' + f.b + ',0.22)');
+      grad.addColorStop(1,   'rgba(' + f.r + ',' + f.g + ',' + f.b + ',0.5)');
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(x0, topSrcY);
+      ctx.bezierCurveTo(cpx, topSrcY, cpx, topDstY, x1, topDstY);
+      ctx.lineTo(x1, botDstY);
+      ctx.bezierCurveTo(cpx, botDstY, cpx, botSrcY, x0, botSrcY);
+      ctx.closePath();
+      ctx.fillStyle = grad;
+      ctx.fill();
+
+      // ribbon edge glow
+      ctx.beginPath();
+      ctx.moveTo(x0, topSrcY);
+      ctx.bezierCurveTo(cpx, topSrcY, cpx, topDstY, x1, topDstY);
+      ctx.strokeStyle = 'rgba(' + f.r + ',' + f.g + ',' + f.b + ',0.55)';
+      ctx.lineWidth = 1.2;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(x0, botSrcY);
+      ctx.bezierCurveTo(cpx, botSrcY, cpx, botDstY, x1, botDstY);
+      ctx.strokeStyle = 'rgba(' + f.r + ',' + f.g + ',' + f.b + ',0.35)';
+      ctx.lineWidth = 0.7;
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    // ── source block (left)
+    var srcGrad = ctx.createLinearGradient(0, L.srcY, L.srcX, L.srcY + L.srcH);
+    srcGrad.addColorStop(0, 'rgba(255,194,75,0.18)');
+    srcGrad.addColorStop(1, 'rgba(63,224,255,0.10)');
+    ctx.save();
+    ctx.fillStyle = srcGrad;
+    ctx.strokeStyle = 'rgba(255,194,75,0.55)';
+    ctx.lineWidth = 1.5;
+    roundRect(ctx, 12, L.srcY, L.srcX - 12, L.srcH, 8);
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+
+    // source label
+    ctx.save();
+    ctx.font = '600 12px "IBM Plex Mono", monospace';
+    ctx.fillStyle = 'rgba(255,194,75,0.9)';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    var srcLabelX = (12 + L.srcX) / 2;
+    if (lang === 'zh') {
+      ctx.font = '600 12px "Noto Sans SC", sans-serif';
+      wrapText(ctx, '总电力输入', srcLabelX, L.srcY + L.srcH * 0.3, L.srcX - 22, 18);
+      ctx.font = '500 11px "IBM Plex Mono", monospace';
+      ctx.fillStyle = 'rgba(255,224,154,0.85)';
+      ctx.fillText(totalMW() + ' MW', srcLabelX, L.srcY + L.srcH * 0.52);
+      ctx.font = '400 10px "Noto Sans SC", sans-serif';
+      ctx.fillStyle = 'rgba(234,241,255,0.4)';
+      ctx.fillText(throughput + '千片/月', srcLabelX, L.srcY + L.srcH * 0.65);
+    } else {
+      wrapText(ctx, 'GRID POWER INPUT', srcLabelX, L.srcY + L.srcH * 0.28, L.srcX - 22, 16);
+      ctx.font = '500 11px "IBM Plex Mono", monospace';
+      ctx.fillStyle = 'rgba(255,224,154,0.85)';
+      ctx.fillText(totalMW() + ' MW', srcLabelX, L.srcY + L.srcH * 0.50);
+      ctx.font = '400 10px "IBM Plex Mono", monospace';
+      ctx.fillStyle = 'rgba(234,241,255,0.4)';
+      ctx.fillText(throughput + 'k wfrs/mo', srcLabelX, L.srcY + L.srcH * 0.63);
+    }
+    ctx.restore();
+
+    // ── destination blocks (right) + labels
+    for (var j = 0; j < L.ribbons.length; j++) {
+      var rib2 = L.ribbons[j];
+      var f2 = rib2.f;
+      var dh = rib2.rh * 0.76;
+      var dy = rib2.dstY - dh / 2;
+      var dx = L.dstX;
+      var dw = W - dx - 12;
+
+      // block fill
+      ctx.save();
+      var bGrad = ctx.createLinearGradient(dx, dy, dx + dw, dy + dh);
+      bGrad.addColorStop(0, 'rgba(' + f2.r + ',' + f2.g + ',' + f2.b + ',0.22)');
+      bGrad.addColorStop(1, 'rgba(' + f2.r + ',' + f2.g + ',' + f2.b + ',0.06)');
+      ctx.fillStyle = bGrad;
+      ctx.strokeStyle = 'rgba(' + f2.r + ',' + f2.g + ',' + f2.b + ',0.5)';
+      ctx.lineWidth = 1;
+      roundRect(ctx, dx, dy, dw, dh, 5);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+
+      // label inside block
+      ctx.save();
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      var bx = dx + dw / 2;
+      var by = rib2.dstY;
+      var mw2 = Math.round(totalMW() * f2.share);
+      var pct = Math.round(f2.share * 100);
+
+      if (lang === 'zh') {
+        ctx.font = '500 11px "Noto Sans SC", sans-serif';
+        ctx.fillStyle = 'rgba(' + f2.r + ',' + f2.g + ',' + f2.b + ',0.92)';
+        ctx.fillText(f2.cn, bx, by - (dh > 34 ? 9 : 0));
+        if (dh > 34) {
+          ctx.font = '400 10px "IBM Plex Mono", monospace';
+          ctx.fillStyle = 'rgba(234,241,255,0.55)';
+          ctx.fillText(pct + '% · ' + mw2 + 'MW', bx, by + 10);
+        }
+      } else {
+        ctx.font = '500 11px "IBM Plex Mono", monospace';
+        ctx.fillStyle = 'rgba(' + f2.r + ',' + f2.g + ',' + f2.b + ',0.92)';
+        ctx.fillText(f2.en, bx, by - (dh > 34 ? 9 : 0));
+        if (dh > 34) {
+          ctx.font = '400 10px "IBM Plex Mono", monospace';
+          ctx.fillStyle = 'rgba(234,241,255,0.55)';
+          ctx.fillText(pct + '% · ' + mw2 + 'MW', bx, by + 10);
+        }
+      }
+      ctx.restore();
+    }
+
+    // ── title overlay
+    ctx.save();
+    ctx.font = '11px "IBM Plex Mono", monospace';
+    ctx.fillStyle = 'rgba(234,241,255,0.25)';
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'bottom';
+    ctx.fillText('FAB ENERGY FLOW · SANKEY MODEL', 14, H - 10);
+    ctx.restore();
+  }
+
+  // ── PARTICLES ─────────────────────────────────────────────────────────────
+  function spawnParticles() {
+    particles = [];
+    if (REDUCE) return;
+    var L = layout();
+    var mw = totalMW();
+    // count per flow proportional to share, scaled to throughput
+    for (var i = 0; i < FLOWS.length; i++) {
+      var f = FLOWS[i];
+      var count = Math.max(4, Math.round(f.share * 60 * (throughput / BASE_THROUGHPUT)));
+      for (var k = 0; k < count; k++) {
+        var rib = L.ribbons[i];
+        particles.push({
+          ribIdx: i,
+          t: Math.random(),          // position along bezier [0,1]
+          speed: 0.004 + Math.random() * 0.006 * (f.share / 0.32),
+          radius: 1.4 + Math.random() * 1.6,
+          alpha: 0.5 + Math.random() * 0.5,
+          lane: Math.random()        // 0=center, ±0.5=edge
+        });
+      }
+    }
+  }
+
+  function bezierPoint(t, p0x, p0y, p1x, p1y, p2x, p2y, p3x, p3y) {
+    var mt = 1 - t;
+    var mt2 = mt * mt;
+    var mt3 = mt2 * mt;
+    var t2 = t * t;
+    var t3 = t2 * t;
+    return {
+      x: mt3*p0x + 3*mt2*t*p1x + 3*mt*t2*p2x + t3*p3x,
+      y: mt3*p0y + 3*mt2*t*p1y + 3*mt*t2*p2y + t3*p3y
+    };
+  }
+
+  function drawParticles() {
+    if (!ctx || !W || !H) return;
+    var L = layout();
+    var cpx = (L.srcX + L.dstX) / 2;
+
+    for (var i = 0; i < particles.length; i++) {
+      var p = particles[i];
+      var rib = L.ribbons[p.ribIdx];
+      var f = rib.f;
+
+      // interpolate lane between top and bottom bezier curves
+      var topPt = bezierPoint(p.t,
+        L.srcX, rib.srcY - rib.srcH/2,
+        cpx, rib.srcY - rib.srcH/2,
+        cpx, rib.dstY - rib.rh*0.38,
+        L.dstX, rib.dstY - rib.rh*0.38);
+      var botPt = bezierPoint(p.t,
+        L.srcX, rib.srcY + rib.srcH/2,
+        cpx, rib.srcY + rib.srcH/2,
+        cpx, rib.dstY + rib.rh*0.38,
+        L.dstX, rib.dstY + rib.rh*0.38);
+
+      var mix = 0.5 + (p.lane - 0.5) * 0.7;
+      var px2 = topPt.x + (botPt.x - topPt.x) * mix;
+      var py2 = topPt.y + (botPt.y - topPt.y) * mix;
+
+      // glow halo
+      var gr = ctx.createRadialGradient(px2, py2, 0, px2, py2, p.radius * 3.5);
+      gr.addColorStop(0,   'rgba(' + f.r + ',' + f.g + ',' + f.b + ',' + (p.alpha * 0.85).toFixed(3) + ')');
+      gr.addColorStop(0.5, 'rgba(' + f.r + ',' + f.g + ',' + f.b + ',' + (p.alpha * 0.35).toFixed(3) + ')');
+      gr.addColorStop(1,   'rgba(' + f.r + ',' + f.g + ',' + f.b + ',0)');
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(px2, py2, p.radius * 3.5, 0, Math.PI * 2);
+      ctx.fillStyle = gr;
+      ctx.fill();
+
+      // core dot
+      ctx.beginPath();
+      ctx.arc(px2, py2, p.radius, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(' + f.r + ',' + f.g + ',' + f.b + ',' + p.alpha.toFixed(3) + ')';
+      ctx.fill();
+      ctx.restore();
+    }
+  }
+
+  function stepParticles() {
+    if (REDUCE) return;
+    for (var i = 0; i < particles.length; i++) {
+      var p = particles[i];
+      p.t += p.speed;
+      if (p.t > 1.0) {
+        p.t = 0;
+        p.lane = Math.random();
+      }
+    }
+  }
+
+  // ── ANIMATION LOOP ────────────────────────────────────────────────────────
+  function frame(ts) {
+    if (!cv) return;
+    var dt = ts - lastTime;
+    if (dt > 12) {
+      lastTime = ts;
+      if (!ctx || !W || !H) { animId = requestAnimationFrame(frame); return; }
+      ctx.clearRect(0, 0, W, H);
+      drawStatic();
+      if (!REDUCE) {
+        stepParticles();
+        drawParticles();
+      }
+    }
+    animId = requestAnimationFrame(frame);
+  }
+
+  // ── READOUT ───────────────────────────────────────────────────────────────
+  function updateReadout() {
+    var el = document.getElementById('p07-readout');
+    var tl = document.getElementById('p07-throughput-label');
+    if (!el) return;
+    var mw = totalMW();
+    var kwh_w = kwhPerWafer();
+    var kwh_c = kwhPerChip();
+    var lang = document.documentElement.getAttribute('data-lang') || 'en';
+    if (lang === 'zh') {
+      el.innerHTML =
+        '总功率：<b style="color:var(--current-bright)">' + mw + ' MW</b>　' +
+        '每片晶圆电耗：<b style="color:var(--reactor)">' + kwh_w.toLocaleString() + ' kWh</b>　' +
+        '每枚芯片电耗（估算）：<b style="color:var(--watt-bright)">' + kwh_c + ' kWh</b>';
+      if (tl) tl.innerHTML = throughput + ',000 <span class="cn">片/月</span>';
+    } else {
+      el.innerHTML =
+        'Total fab load: <b style="color:var(--current-bright)">' + mw + ' MW</b>&ensp;|&ensp;' +
+        'Energy per wafer: <b style="color:var(--reactor)">' + kwh_w.toLocaleString() + ' kWh</b>&ensp;|&ensp;' +
+        'Est. energy per chip: <b style="color:var(--watt-bright)">' + kwh_c + ' kWh</b>';
+      if (tl) tl.innerHTML = throughput + ',000 <span class="en">wafers/month</span>';
+    }
+  }
+
+  // ── SLIDER ────────────────────────────────────────────────────────────────
+  var slider = document.getElementById('p07-slider');
+  if (slider) {
+    slider.addEventListener('input', function() {
+      throughput = parseInt(this.value, 10);
+      spawnParticles();
+      updateReadout();
+      if (REDUCE) { ctx.clearRect(0,0,W,H); drawStatic(); }
+    });
+  }
+
+  // ── i18n observer ─────────────────────────────────────────────────────────
+  var mo = new MutationObserver(function() { updateReadout(); });
+  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-lang'] });
+
+  // ── HELPERS ───────────────────────────────────────────────────────────────
+  function roundRect(c, x, y, w, h, r) {
+    c.beginPath();
+    c.moveTo(x + r, y);
+    c.lineTo(x + w - r, y);
+    c.quadraticCurveTo(x + w, y, x + w, y + r);
+    c.lineTo(x + w, y + h - r);
+    c.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    c.lineTo(x + r, y + h);
+    c.quadraticCurveTo(x, y + h, x, y + h - r);
+    c.lineTo(x, y + r);
+    c.quadraticCurveTo(x, y, x + r, y);
+    c.closePath();
+  }
+
+  function wrapText(c, text, x, y, maxW, lineH) {
+    var words = text.split(' ');
+    var line = '';
+    var lines = [];
+    for (var n = 0; n < words.length; n++) {
+      var testLine = line + words[n] + ' ';
+      var m = c.measureText(testLine);
+      if (m.width > maxW && n > 0) { lines.push(line); line = words[n] + ' '; }
+      else { line = testLine; }
+    }
+    lines.push(line);
+    var startY = y - ((lines.length - 1) * lineH) / 2;
+    for (var i = 0; i < lines.length; i++) {
+      c.fillText(lines[i].trim(), x, startY + i * lineH);
+    }
+  }
+
+  // ── INIT ──────────────────────────────────────────────────────────────────
+  spawnParticles();
+  updateReadout();
+
+  if (REDUCE) {
+    drawStatic();
+  } else {
+    animId = requestAnimationFrame(frame);
+  }
+
+})();
+</script>

@@ -1,0 +1,556 @@
+<section class="part" id="part-06" data-part="6" data-roman="VI" data-title-en="The AI Electricity Explosion" data-title-cn="AI 电力大爆炸">
+
+  <div class="part-head reveal">
+    <div class="part-kicker">
+      <span class="en">PART VI · The AI Electricity Explosion</span>
+      <span class="cn">第六部分 · AI 电力大爆炸</span>
+    </div>
+    <h2 class="part-title">
+      <span class="en">The AI Electricity Explosion</span>
+      <span class="cn">AI 电力大爆炸</span>
+    </h2>
+    <p class="part-lead">
+      <span class="en">A new kind of electricity consumer has emerged — one that grows faster than any industrial revolution, and whose appetite may reshape the global grid within a single generation.</span>
+      <span class="cn">一种全新的电力消费者已经出现——它的增长速度超过任何一次工业革命，它的胃口可能在一代人之内重塑全球电网。</span>
+    </p>
+  </div>
+
+  <div class="part-body reveal">
+    <span class="en">A single NVIDIA H100 GPU draws roughly 700 watts — about as much as a microwave oven running continuously. But no AI system runs on a single chip. The large language models powering modern AI are trained on clusters of 10,000, 50,000, even 100,000 GPUs operating in synchronized lockstep. Training a frontier model like GPT-4 consumed an estimated 1–10 gigawatt-hours. GPT-5-class systems may need 100× more. And training is only the beginning: inference — answering billions of daily queries — may ultimately dwarf training energy in aggregate.</span>
+    <span class="cn">一块英伟达 H100 GPU 大约消耗 700 瓦特——相当于一台微波炉持续运行的功率。但没有任何 AI 系统能靠单块芯片运转。驱动现代 AI 的大型语言模型，需要在由 1 万、5 万乃至 10 万块 GPU 组成的集群上同步训练。训练像 GPT-4 这样的前沿模型，估计需要消耗 1 至 10 吉瓦时的电能。GPT-5 级别的系统可能需要多出 100 倍。而训练只是开始：推理——即每天响应数十亿次查询——其总体能耗最终可能远超训练阶段。</span>
+  </div>
+
+  <div class="part-body reveal">
+    <span class="en">The feedback loop is self-reinforcing and accelerating: more compute produces more capable AI, which drives broader adoption, which demands more compute, which requires vastly more electricity. Data center campuses are already being planned at gigawatt scale — equivalent to adding a new nuclear power plant per campus. Microsoft, Google, Meta, and Amazon are collectively committing hundreds of billions of dollars to build AI infrastructure over the coming decade. The question is no longer whether AI will become a dominant electricity consumer, but how soon it will cross the threshold where it reshapes the entire global energy system.</span>
+    <span class="cn">这一反馈循环是自我强化、持续加速的：更多算力产生更强大的 AI，更强大的 AI 带动更广泛的应用，更广泛的应用要求更多算力，而更多算力又需要远更多的电力。如今，数据中心园区已在以吉瓦级规模规划建设——相当于每个园区新增一座核电站。微软、谷歌、Meta 和亚马逊在未来十年间将联合投入数千亿美元来构建 AI 基础设施。问题已不再是 AI 是否会成为电力消费的主导力量，而是它何时会跨越那个临界点，重塑整个全球能源体系。</span>
+  </div>
+
+  <div class="grid grid-4 reveal">
+    <div class="stat">
+      <div class="sv">~700 W</div>
+      <div class="sl"><span class="en">Per H100 GPU</span><span class="cn">每块 H100 GPU</span></div>
+      <div class="sd"><span class="en">Peak thermal design power per NVIDIA H100 SXM5. A cluster of 100k GPUs = ~70 MW continuous draw.</span><span class="cn">英伟达 H100 SXM5 峰值热设计功耗。10 万块 GPU 集群持续消耗约 70 兆瓦。</span></div>
+    </div>
+    <div class="stat">
+      <div class="sv">1–10 GWh</div>
+      <div class="sl"><span class="en">GPT-4 Training Energy</span><span class="cn">GPT-4 训练能耗</span></div>
+      <div class="sd"><span class="en">Estimated training run energy. Next-generation frontier models may consume 100–1,000 GWh per run.</span><span class="cn">预估训练运行能耗。下一代前沿模型每次训练可能消耗 100 至 1000 吉瓦时。</span></div>
+    </div>
+    <div class="stat">
+      <div class="sv">~500 TWh</div>
+      <div class="sl"><span class="en">Global Data Centers 2024</span><span class="cn">2024 年全球数据中心</span></div>
+      <div class="sd"><span class="en">IEA estimate for total data center electricity consumption, ~2% of global use — set to multiply rapidly.</span><span class="cn">国际能源署估计，占全球用电量约 2%——预计将迅速倍增。</span></div>
+    </div>
+    <div class="stat">
+      <div class="sv">&gt;1 GW</div>
+      <div class="sl"><span class="en">Planned Campus Scale</span><span class="cn">规划中的园区规模</span></div>
+      <div class="sd"><span class="en">Multiple hyperscaler AI campuses are being designed at 1–5 GW capacity — a new class of electricity consumer.</span><span class="cn">多个超大规模 AI 园区正以 1 至 5 吉瓦容量设计建造——一类全新的电力消费体正在诞生。</span></div>
+    </div>
+  </div>
+
+  <div class="grid grid-3 reveal" style="margin-top:18px">
+    <div class="card">
+      <div class="ci"><span class="en">TRAINING COMPUTE</span><span class="cn">训练算力</span></div>
+      <div class="ct"><span class="en">Exponential Scaling</span><span class="cn">指数级扩展</span></div>
+      <div class="cb">
+        <span class="en">AI training compute has grown roughly 4–5× per year since 2012, far outpacing Moore's Law. Each new frontier model draws an order of magnitude more power than its predecessor. Scaling laws show no sign of breaking — yet.</span>
+        <span class="cn">自 2012 年以来，AI 训练算力每年增长约 4 至 5 倍，远超摩尔定律的步伐。每一个新的前沿模型的耗电量都比上一代高出一个数量级。缩放定律目前尚未显示出失效的迹象。</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ci"><span class="en">INFERENCE INFRASTRUCTURE</span><span class="cn">推理基础设施</span></div>
+      <div class="ct"><span class="en">Always-On Demand</span><span class="cn">永不停歇的需求</span></div>
+      <div class="cb">
+        <span class="en">Inference — serving queries in real time — runs 24/7 at scale. As AI becomes embedded in every application, inference energy dwarfs training. A single ChatGPT query uses roughly 10× the electricity of a Google search.</span>
+        <span class="cn">推理——实时处理查询——以大规模方式每天 24 小时不间断运行。随着 AI 融入每一个应用，推理能耗将远超训练。一次 ChatGPT 查询消耗的电能大约是谷歌搜索的 10 倍。</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ci"><span class="en">THE FEEDBACK LOOP</span><span class="cn">反馈回路</span></div>
+      <div class="ct"><span class="en">Compute → Capability → Adoption</span><span class="cn">算力 → 能力 → 普及</span></div>
+      <div class="cb">
+        <span class="en">More capable AI unlocks new use cases. New use cases drive adoption. Adoption demands more inference capacity. More inference demands more data centers. More data centers demand ever more electricity — with no natural ceiling in sight.</span>
+        <span class="cn">更强大的 AI 解锁了新的应用场景。新的场景驱动普及。普及要求更多推理容量。更多推理要求更多数据中心。更多数据中心要求越来越多的电力——目前尚无自然上限可见。</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIZ -->
+  <div class="viz reveal">
+    <div class="viz-head">
+      <div class="viz-title">
+        <span class="en">AI Power Curve Simulator</span>
+        <span class="cn">AI 电力曲线模拟器</span>
+      </div>
+      <div class="viz-hint">
+        <span class="en">Adjust sliders · watch the curve shift</span>
+        <span class="cn">调整滑块 · 观察曲线变化</span>
+      </div>
+    </div>
+
+    <div class="viz-stage" style="height:420px">
+      <canvas id="p06-canvas" style="width:100%;height:100%"></canvas>
+    </div>
+
+    <div class="viz-controls">
+      <div class="field">
+        <label><span class="en">Compute growth rate / yr</span><span class="cn">算力年增长率</span></label>
+        <input type="range" class="range" id="p06-growth" min="5" max="80" value="40" step="1">
+        <span class="readout" id="p06-growth-out">40%</span>
+      </div>
+      <div class="field">
+        <label><span class="en">Hardware efficiency gain / yr</span><span class="cn">硬件效率年提升率</span></label>
+        <input type="range" class="range" id="p06-eff" min="5" max="50" value="25" step="1">
+        <span class="readout" id="p06-eff-out">25%</span>
+      </div>
+      <div class="field">
+        <label><span class="en">Adoption multiplier</span><span class="cn">普及倍增系数</span></label>
+        <input type="range" class="range" id="p06-adopt" min="1" max="5" value="2.5" step="0.1">
+        <span class="readout" id="p06-adopt-out">2.5×</span>
+      </div>
+    </div>
+
+    <div class="viz-readout" id="p06-readout">—</div>
+  </div>
+
+  <div class="quote reveal">
+    <span class="en">"The question for the next decade is not whether AI will consume more electricity — it will. The question is whether we can build the clean generation capacity fast enough to keep it from carbonizing intelligence itself."</span>
+    <span class="cn">「未来十年的问题不在于 AI 是否会消耗更多电力——它当然会。问题在于，我们能否足够快地建设清洁发电产能，以防止智能本身被碳排放所污染。」</span>
+    <span class="attr">
+      <span class="en">Synthesis · Power Civilization Engine</span>
+      <span class="cn">综合观点 · 能量文明引擎</span>
+    </span>
+  </div>
+
+</section>
+
+<script>
+(function(){
+  'use strict';
+
+  var cv = document.getElementById('p06-canvas');
+  if (!cv) return;
+  var ctx = cv.getContext('2d');
+  var stage = cv.parentNode;
+  var W, H;
+
+  function resize() {
+    var r = stage.getBoundingClientRect();
+    cv.width = r.width;
+    cv.height = r.height;
+    W = r.width;
+    H = r.height;
+  }
+  resize();
+  window.addEventListener('resize', function(){ resize(); draw(); });
+
+  var REDUCE = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---------- model params ----------
+  var BASE_YEAR  = 2024;
+  var END_YEAR   = 2040;
+  var YEARS      = END_YEAR - BASE_YEAR + 1;
+  // IEA-aligned baseline: AI+data-center portion ~150 TWh in 2024
+  var BASE_AI_TWH = 150;
+  // Global electricity 2024 ~29,000 TWh, growing ~2%/yr
+  var BASE_GRID_TWH = 29000;
+  var GRID_GROWTH = 0.02;
+  // Crossover threshold: when AI hits 10% of global grid
+  var THRESHOLD_PCT = 0.10;
+
+  var grSlider = document.getElementById('p06-growth');
+  var efSlider = document.getElementById('p06-eff');
+  var adSlider = document.getElementById('p06-adopt');
+  var grOut    = document.getElementById('p06-growth-out');
+  var efOut    = document.getElementById('p06-eff-out');
+  var adOut    = document.getElementById('p06-adopt-out');
+  var readout  = document.getElementById('p06-readout');
+
+  function getParams() {
+    return {
+      gr: parseFloat(grSlider.value) / 100,
+      ef: parseFloat(efSlider.value) / 100,
+      ad: parseFloat(adSlider.value)
+    };
+  }
+
+  function computeSeries(p) {
+    var aiTWh   = new Array(YEARS);
+    var gridTWh = new Array(YEARS);
+    var netGrowth = (p.gr - p.ef) * p.ad;
+    for (var i = 0; i < YEARS; i++) {
+      var factor = Math.pow(1 + netGrowth, i);
+      aiTWh[i] = BASE_AI_TWH * factor;
+      gridTWh[i] = BASE_GRID_TWH * Math.pow(1 + GRID_GROWTH, i);
+    }
+    return { ai: aiTWh, grid: gridTWh };
+  }
+
+  function findCrossover(ai, grid) {
+    for (var i = 0; i < YEARS; i++) {
+      if (ai[i] / grid[i] >= THRESHOLD_PCT) return BASE_YEAR + i;
+    }
+    return null;
+  }
+
+  // colour helpers — no hex.replace
+  function hexToRgb(hex) {
+    var h = hex.replace('#','');
+    if (h.length === 3) h = h[0]+h[0]+h[1]+h[1]+h[2]+h[2];
+    var n = parseInt(h, 16);
+    return { r: (n>>16)&255, g: (n>>8)&255, b: n&255 };
+  }
+  function rgba(r,g,b,a){ return 'rgba('+r+','+g+','+b+','+a+')'; }
+
+  // palette (extracted numerically)
+  var C = {
+    watt:    hexToRgb('3fe0ff'),   // cyan
+    current: hexToRgb('ffc24b'),   // amber/gold
+    plasma:  hexToRgb('5b8cff'),   // blue
+    reactor: hexToRgb('38f2b0'),   // green
+    fusion:  hexToRgb('ff5ea8'),   // magenta
+    ink:     hexToRgb('eaf1ff')
+  };
+
+  function cr(c, a){ return rgba(c.r, c.g, c.b, a); }
+
+  // ---------- GPU farm grid state ----------
+  var GRID_COLS = 18;
+  var GRID_ROWS = 8;
+  var TOTAL_CELLS = GRID_COLS * GRID_ROWS;
+  // each cell has a brightness [0,1] and a hue variant
+  var cells = [];
+  for (var i = 0; i < TOTAL_CELLS; i++) {
+    cells.push({
+      bright: Math.random() * 0.3,
+      target: Math.random() * 0.4,
+      pulse:  Math.random() * Math.PI * 2,
+      hue:    Math.floor(Math.random() * 4)  // 0=watt,1=current,2=plasma,3=reactor
+    });
+  }
+  var CELL_COLORS = [C.watt, C.current, C.plasma, C.reactor];
+
+  var raf = null;
+  var lastTs = 0;
+
+  function updateCells(pct2040, dt) {
+    // pct2040: AI share of grid in 2040 (0-1)
+    var targetActive = Math.min(1, pct2040 / 0.5);
+    for (var i = 0; i < TOTAL_CELLS; i++) {
+      var c = cells[i];
+      c.pulse += dt * (0.8 + Math.random() * 0.4);
+      var cellFrac = i / TOTAL_CELLS;
+      var isActive = cellFrac < targetActive;
+      c.target = isActive ? (0.5 + 0.5 * Math.sin(c.pulse)) : (0.05 + 0.05 * Math.sin(c.pulse * 0.3));
+      c.bright += (c.target - c.bright) * Math.min(1, dt * 3);
+      c.bright = Math.max(0, Math.min(1, c.bright));
+    }
+  }
+
+  function drawFarmGrid(farmX, farmY, farmW, farmH, pct2040) {
+    var padX = 4, padY = 4;
+    var cellW = (farmW - padX * (GRID_COLS - 1)) / GRID_COLS;
+    var cellH = (farmH - padY * (GRID_ROWS - 1)) / GRID_ROWS;
+    if (cellW < 2 || cellH < 2) return;
+
+    // panel bg
+    ctx.fillStyle = rgba(7,12,24,0.7);
+    ctx.fillRect(farmX, farmY, farmW, farmH);
+    ctx.strokeStyle = rgba(90,150,230,0.15);
+    ctx.lineWidth = 1;
+    ctx.strokeRect(farmX, farmY, farmW, farmH);
+
+    for (var row = 0; row < GRID_ROWS; row++) {
+      for (var col = 0; col < GRID_COLS; col++) {
+        var idx = row * GRID_COLS + col;
+        var c = cells[idx];
+        var cx = farmX + col * (cellW + padX);
+        var cy = farmY + row * (cellH + padY);
+        var col4 = CELL_COLORS[c.hue];
+        var alpha = 0.08 + c.bright * 0.85;
+        ctx.fillStyle = cr(col4, alpha);
+        ctx.fillRect(cx, cy, cellW, cellH);
+        if (c.bright > 0.5) {
+          ctx.shadowColor = cr(col4, 0.7);
+          ctx.shadowBlur = 6;
+          ctx.fillRect(cx + 1, cy + 1, cellW - 2, cellH - 2);
+          ctx.shadowBlur = 0;
+        }
+      }
+    }
+
+    // label
+    ctx.font = '10px "IBM Plex Mono", monospace';
+    ctx.fillStyle = rgba(234,241,255,0.3);
+    ctx.textAlign = 'left';
+    var lang = document.documentElement.getAttribute('data-lang');
+    ctx.fillText(lang === 'zh' ? 'GPU 阵列' : 'GPU FARM', farmX + 4, farmY - 6);
+  }
+
+  function draw(ts) {
+    if (!W || !H) return;
+    var dt = ts ? Math.min((ts - lastTs) / 1000, 0.1) : 0;
+    lastTs = ts || 0;
+
+    var p  = getParams();
+    var s  = computeSeries(p);
+    var ai = s.ai, grid = s.grid;
+    var crossYear = findCrossover(ai, grid);
+
+    var pct2040 = ai[YEARS-1] / grid[YEARS-1];
+    if (!REDUCE) updateCells(pct2040, dt);
+
+    ctx.clearRect(0, 0, W, H);
+
+    // --- layout ---
+    var PAD_L = 74, PAD_R = 20, PAD_T = 30, PAD_B = 46;
+    var FARM_W = Math.min(Math.floor(W * 0.28), 230);
+    var farmX, farmY, farmW, farmH;
+
+    if (W > 680) {
+      farmW = FARM_W;
+      farmH = Math.floor(H * 0.46);
+      farmX = W - farmW - PAD_R - 4;
+      farmY = PAD_T + 24;
+      PAD_R = FARM_W + 32;
+    }
+
+    var chartX = PAD_L;
+    var chartY = PAD_T;
+    var chartW = W - PAD_L - PAD_R;
+    var chartH = H - PAD_T - PAD_B;
+    if (chartW < 60 || chartH < 60) return;
+
+    // find max for Y axis
+    var maxVal = 0;
+    for (var i = 0; i < YEARS; i++) {
+      if (ai[i] > maxVal) maxVal = ai[i];
+      if (grid[i] > maxVal) maxVal = grid[i];
+    }
+    maxVal *= 1.08;
+
+    function xOf(yr) { return chartX + (yr - BASE_YEAR) / (END_YEAR - BASE_YEAR) * chartW; }
+    function yOf(v)  { return chartY + chartH - (v / maxVal) * chartH; }
+
+    // grid lines
+    ctx.lineWidth = 1;
+    var GRID_LINES = 5;
+    for (var gi = 0; gi <= GRID_LINES; gi++) {
+      var v = (maxVal / GRID_LINES) * gi;
+      var gy = yOf(v);
+      ctx.strokeStyle = rgba(90,150,230, gi === 0 ? 0.35 : 0.10);
+      ctx.beginPath(); ctx.moveTo(chartX, gy); ctx.lineTo(chartX + chartW, gy); ctx.stroke();
+      ctx.font = '10px "IBM Plex Mono", monospace';
+      ctx.fillStyle = rgba(234,241,255,0.38);
+      ctx.textAlign = 'right';
+      var label = v >= 1000 ? (v/1000).toFixed(1)+'k TWh' : Math.round(v)+' TWh';
+      ctx.fillText(label, chartX - 6, gy + 3.5);
+    }
+
+    // year axis labels
+    ctx.textAlign = 'center';
+    ctx.fillStyle = rgba(234,241,255,0.38);
+    ctx.font = '10px "IBM Plex Mono", monospace';
+    for (var yr = BASE_YEAR; yr <= END_YEAR; yr += 4) {
+      ctx.fillText(yr, xOf(yr), chartY + chartH + 14);
+    }
+
+    // ---- grid (global) area fill ----
+    var grd = ctx.createLinearGradient(0, chartY, 0, chartY + chartH);
+    grd.addColorStop(0, rgba(91,140,255,0.13));
+    grd.addColorStop(1, rgba(91,140,255,0.02));
+    ctx.beginPath();
+    ctx.moveTo(chartX, chartY + chartH);
+    for (var i = 0; i < YEARS; i++) {
+      ctx.lineTo(xOf(BASE_YEAR + i), yOf(grid[i]));
+    }
+    ctx.lineTo(chartX + chartW, chartY + chartH);
+    ctx.closePath();
+    ctx.fillStyle = grd;
+    ctx.fill();
+
+    // grid line stroke
+    ctx.beginPath();
+    ctx.moveTo(xOf(BASE_YEAR), yOf(grid[0]));
+    for (var i = 1; i < YEARS; i++) ctx.lineTo(xOf(BASE_YEAR + i), yOf(grid[i]));
+    ctx.strokeStyle = rgba(91,140,255,0.5);
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    // ---- 10% threshold band ----
+    ctx.beginPath();
+    ctx.moveTo(chartX, chartY + chartH);
+    for (var i = 0; i < YEARS; i++) {
+      ctx.lineTo(xOf(BASE_YEAR + i), yOf(grid[i] * THRESHOLD_PCT));
+    }
+    ctx.lineTo(chartX + chartW, chartY + chartH);
+    ctx.closePath();
+    ctx.fillStyle = rgba(56,242,176, 0.07);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(xOf(BASE_YEAR), yOf(grid[0] * THRESHOLD_PCT));
+    for (var i = 1; i < YEARS; i++) ctx.lineTo(xOf(BASE_YEAR + i), yOf(grid[i] * THRESHOLD_PCT));
+    ctx.strokeStyle = rgba(56,242,176,0.38);
+    ctx.lineWidth = 1;
+    ctx.setLineDash([5,5]);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    // threshold label
+    var tLabelX = chartX + chartW - 4;
+    var tLabelY = yOf(grid[YEARS-1] * THRESHOLD_PCT) - 6;
+    ctx.font = '9px "IBM Plex Mono", monospace';
+    ctx.fillStyle = rgba(56,242,176,0.65);
+    ctx.textAlign = 'right';
+    var lang2 = document.documentElement.getAttribute('data-lang');
+    ctx.fillText(lang2 === 'zh' ? '10% 全球电网' : '10% of global grid', tLabelX, tLabelY);
+
+    // ---- AI demand area fill ----
+    var aiGrd = ctx.createLinearGradient(0, chartY, 0, chartY + chartH);
+    aiGrd.addColorStop(0, rgba(255,194,75,0.38));
+    aiGrd.addColorStop(0.6, rgba(255,94,168,0.15));
+    aiGrd.addColorStop(1, rgba(63,224,255,0.04));
+    ctx.beginPath();
+    ctx.moveTo(chartX, chartY + chartH);
+    for (var i = 0; i < YEARS; i++) {
+      ctx.lineTo(xOf(BASE_YEAR + i), yOf(ai[i]));
+    }
+    ctx.lineTo(chartX + chartW, chartY + chartH);
+    ctx.closePath();
+    ctx.fillStyle = aiGrd;
+    ctx.fill();
+
+    // AI demand glow line
+    ctx.beginPath();
+    ctx.moveTo(xOf(BASE_YEAR), yOf(ai[0]));
+    for (var i = 1; i < YEARS; i++) ctx.lineTo(xOf(BASE_YEAR + i), yOf(ai[i]));
+    ctx.strokeStyle = rgba(255,194,75,0.25);
+    ctx.lineWidth = 6;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(xOf(BASE_YEAR), yOf(ai[0]));
+    for (var i = 1; i < YEARS; i++) ctx.lineTo(xOf(BASE_YEAR + i), yOf(ai[i]));
+    ctx.strokeStyle = rgba(255,194,75,1.0);
+    ctx.lineWidth = 2.5;
+    ctx.stroke();
+
+    // ---- crossover annotation ----
+    if (crossYear !== null && crossYear <= END_YEAR) {
+      var cx2 = xOf(crossYear);
+      var cyear = crossYear;
+      var aiAtCross = ai[cyear - BASE_YEAR];
+      var cy2 = yOf(aiAtCross);
+
+      // vertical dashed line
+      ctx.setLineDash([4,4]);
+      ctx.strokeStyle = rgba(255,94,168,0.65);
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(cx2, chartY + chartH);
+      ctx.lineTo(cx2, cy2);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // crossover dot
+      ctx.beginPath();
+      ctx.arc(cx2, cy2, 7, 0, Math.PI * 2);
+      ctx.fillStyle = rgba(255,94,168,0.25);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(cx2, cy2, 4, 0, Math.PI * 2);
+      ctx.fillStyle = rgba(255,94,168,1.0);
+      ctx.fill();
+      ctx.shadowColor = rgba(255,94,168,0.9);
+      ctx.shadowBlur = 14;
+      ctx.fill();
+      ctx.shadowBlur = 0;
+
+      // crossover label
+      var lblX = cx2 + 8;
+      if (lblX + 90 > chartX + chartW) lblX = cx2 - 10;
+      ctx.font = '10px "IBM Plex Mono", monospace';
+      ctx.fillStyle = rgba(255,94,168,1.0);
+      ctx.textAlign = lblX > cx2 ? 'left' : 'right';
+      var lang3 = document.documentElement.getAttribute('data-lang');
+      ctx.fillText((lang3 === 'zh' ? '越过阈值 ' : 'CROSSOVER ') + cyear, lblX, cy2 - 10);
+    } else if (crossYear === null) {
+      // no crossover in range
+      ctx.font = '10px "IBM Plex Mono", monospace';
+      ctx.fillStyle = rgba(234,241,255,0.3);
+      ctx.textAlign = 'right';
+      var lang4 = document.documentElement.getAttribute('data-lang');
+      ctx.fillText(lang4 === 'zh' ? '2040年前未越过 10% 阈值' : 'Threshold not crossed before 2040', chartX + chartW - 4, chartY + 16);
+    }
+
+    // chart axis
+    ctx.strokeStyle = rgba(90,150,230,0.35);
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(chartX, chartY); ctx.lineTo(chartX, chartY + chartH); ctx.lineTo(chartX + chartW, chartY + chartH);
+    ctx.stroke();
+
+    // legend
+    var legX = chartX + 10, legY = chartY + 10;
+    function legendDot(x,y,c,lbl){
+      ctx.beginPath(); ctx.arc(x,y,5,0,Math.PI*2); ctx.fillStyle=cr(c,1); ctx.fill();
+      ctx.font = '10px "IBM Plex Mono", monospace';
+      ctx.fillStyle = rgba(234,241,255,0.75);
+      ctx.textAlign = 'left';
+      ctx.fillText(lbl, x+10, y+3.5);
+    }
+    var lang5 = document.documentElement.getAttribute('data-lang');
+    legendDot(legX, legY, C.current, lang5==='zh' ? 'AI 电力需求' : 'AI Electricity Demand');
+    legendDot(legX, legY+17, C.plasma, lang5==='zh' ? '全球电网总量' : 'Global Grid Total');
+    legendDot(legX, legY+34, C.reactor, lang5==='zh' ? '10% 阈值线' : '10% Threshold');
+
+    // GPU farm
+    if (W > 680) {
+      drawFarmGrid(farmX, farmY, farmW, farmH, pct2040);
+      // pct label below farm
+      ctx.font = '10px "IBM Plex Mono", monospace';
+      ctx.fillStyle = rgba(255,194,75,0.75);
+      ctx.textAlign = 'center';
+      var pctStr = (pct2040 * 100).toFixed(1) + '%';
+      ctx.fillText(lang5==='zh' ? 'AI 占比 2040: '+pctStr : 'AI share 2040: '+pctStr, farmX + farmW/2, farmY + farmH + 16);
+    }
+
+    // ---- readout ----
+    var ai2040 = ai[YEARS - 1];
+    var grid2040 = grid[YEARS - 1];
+    var share = (ai2040 / grid2040 * 100).toFixed(1);
+    var crossStr = crossYear !== null ? String(crossYear) : (lang5==='zh' ? '2040年后' : 'after 2040');
+    if (lang5 === 'zh') {
+      readout.innerHTML =
+        '2040 AI 需求：<b style="color:#ffc24b">' + Math.round(ai2040) + ' TWh</b> &nbsp;·&nbsp; ' +
+        '占全球电网：<b style="color:#38f2b0">' + share + '%</b> &nbsp;·&nbsp; ' +
+        '越过 10% 阈值：<b style="color:#ff5ea8">' + crossStr + '</b>';
+    } else {
+      readout.innerHTML =
+        'AI demand 2040: <b style="color:#ffc24b">' + Math.round(ai2040) + ' TWh</b> &nbsp;·&nbsp; ' +
+        'share of global grid: <b style="color:#38f2b0">' + share + '%</b> &nbsp;·&nbsp; ' +
+        'crosses 10% threshold: <b style="color:#ff5ea8">' + crossStr + '</b>';
+    }
+
+    if (!REDUCE) {
+      raf = requestAnimationFrame(draw);
+    }
+  }
+
+  function onInput() {
+    grOut.textContent = grSlider.value + '%';
+    efOut.textContent = efSlider.value + '%';
+    adOut.textContent = parseFloat(adSlider.value).toFixed(1) + '×';
+    if (REDUCE) draw(0);
+  }
+
+  grSlider.addEventListener('input', onInput);
+  efSlider.addEventListener('input', onInput);
+  adSlider.addEventListener('input', onInput);
+
+  if (!REDUCE) {
+    raf = requestAnimationFrame(draw);
+  } else {
+    draw(0);
+  }
+})();
+</script>
